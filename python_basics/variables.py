@@ -20,5 +20,12 @@ print(id(t))  #4331018480
 f = "hi"
 g = "hello"
 
-print(id(f))  
-print(id(g))
+print(id(f))  #4359094944 
+print(id(g))  #4333771568
+
+"""both are pointing to different objects in memory because both contains different data"""
+
+a = 10 
+b = 10 
+print(id(a))
+print(id(b))
