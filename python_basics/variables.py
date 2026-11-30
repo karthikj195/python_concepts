@@ -27,5 +27,8 @@ print(id(g))  #4333771568
 
 a = 10 
 b = 10 
-print(id(a))
-print(id(b))
+print(id(a)) # 4394228160
+print(id(b)) # 4394228160 
+
+"""both are pointing to same memory location because integer is immutable"""
+
