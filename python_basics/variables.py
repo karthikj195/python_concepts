@@ -32,3 +32,7 @@ print(id(b)) # 4394228160
 
 """both are pointing to same memory location because integer is immutable"""
 
+a = [1,2,3]
+b = [1,2,3]
+print(id(a)) # 4394228160
+print(id(b)) # 4394228160   
