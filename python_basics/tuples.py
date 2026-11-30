@@ -28,3 +28,5 @@ print(t.count(1)) #2
 t = (1, 2, 3, 1, 2, 3)
 print(t.index(1)) #0
 print(t.index(2)) #1
+
+
