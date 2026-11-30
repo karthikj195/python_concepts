@@ -77,6 +77,10 @@ print(s.index("H")) #0
 print(s.rindex("o")) #18
 print(s.find("h"))  #3
 print(s.rfind("u")) #19
+
+"""index will throuw error if the character is not found in the string but 
+find will return -1 if the character is not found in the string"""
+
 print(s.count("o")) #2 
 print(s.count("o", 1))      #2
 print(s.count("o", 1, 10))   #0
