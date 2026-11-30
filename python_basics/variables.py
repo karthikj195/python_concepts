@@ -34,5 +34,9 @@ print(id(b)) # 4394228160
 
 a = [1,2,3]
 b = [1,2,3]
-print(id(a)) # 4394228160
-print(id(b)) # 4394228160   
+print(id(a)) # 4367600000
+print(id(b)) # 4367601792
+
+"""both are pointing to different memory location because list is mutable and both contains same data 
+but they are different objects in memory"""
+
