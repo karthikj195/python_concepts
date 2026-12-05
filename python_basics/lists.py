@@ -68,15 +68,17 @@ l.sort(reverse=True) # it will sort the list in descending order
 print(l) #[99, 96, 65, 45, 1, 0]
 
 
-l = ["ant", "air", "zebra", "aunty", "ball", "shirt", "eye", "dog", "sh"]
-l.sort()
-print(l) #['air', 'ant', 'aunty', 'ball', 'dog', 'eye', 'sh', 'shirt', 'zebra'] 
-l.sort(reverse=True)
-print(l) #['zebra', 'shirt', 'sh', 'eye', 'dog', 'ball', 'aunty', 'ant', 'air']
+l = ["ant", "air", "aunty", "zebra", "ball", "shirt", "eye", "dog", "sh"]
+# l.sort()
+# print(l) #['air', 'ant', 'aunty', 'ball', 'dog', 'eye', 'sh', 'shirt', 'zebra'] 
+# l.sort(reverse=True)
+# print(l) #['zebra', 'shirt', 'sh', 'eye', 'dog', 'ball', 'aunty', 'ant', 'air']
 
-l.sort(key=len) # it will sort the list based on the length of the elements in ascending order
-print(l) #['sh', 'air', 'ant', 'dog', 'eye', 'ball', 'shirt', 'aunty', 'zebra'] 
+# l.sort(key=len) # it will sort the list based on the length of the elements in ascending order
+# print(l) #['sh', 'air', 'ant', 'dog', 'eye', 'ball', 'shirt', 'aunty', 'zebra'] 
+
 l.sort(key=len, reverse=True) # it will sort the list based on the length of the elements in descending order
-print(l) #['aunty', 'shirt', 'zebra', 'ball', 'eye', 'dog', 'ant', 'air', 'sh']
+print(l) #['aunty', 'zebra', 'shirt', 'ball', 'eye', 'dog', 'ant', 'air', 'sh']
 
 """why aunty is coming before shirt because both have same length but aunty is coming before shirt because it is coming first in the list"""
+
