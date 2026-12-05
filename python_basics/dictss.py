@@ -30,8 +30,10 @@ print(d) #{'a': 1, 'b': 2, 'c': 3, 'd': 4, 'e': 5, 'f': 6, 'g': None}. it will a
 
 
 d.pop("a") # it will remove the key-value pair from the dictionary and return the value of the key
-print(d) #{'b': 2, 'c': 3, 'd': 4, 'e': 5, 'f': 6, 'g': None}   
-print(d.pop("b")) #2
+print(d) #{'b': 2, 'c': 3, 'd': 4, 'e': 5, 'f': 6, 'g': None}  
+"if we didnt pass the key to pop method it will raise a TypeError because pop method requires at least one argument which is the key to be removed from the dictionary" 
+# d.pop() #error
+print(d.pop("b")) #2. it will remove the key-value pair from the dictionary and return the value of the key
 print(d) #{'c': 3, 'd': 4, 'e': 5, 'f': 6, 'g': None}
 
 """pop removes the key-value pair from the dictionary and returns the value of the key.
